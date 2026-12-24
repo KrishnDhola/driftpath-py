@@ -21,7 +21,7 @@ __all__ = [
     "__version__",
 ]
 
-version = __version__ = "1.0.0"
+version = __version__ = "1.0.1"
 
 DEFAULT_TARGET_WIDTH = 24.0
 DEFAULT_BASE_MS = 180.0

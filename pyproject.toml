@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "driftpath"
-version = "1.0.0"
+version = "1.0.1"
 description = "Human-like pointer paths. Zero-dependency generator for natural cursor movement between two points: smooth easing, gentle drift, micro tremor and optional overshoot."
 readme = "README.md"
 license = "MIT"
