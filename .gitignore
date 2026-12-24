@@ -1,0 +1,11 @@
+dist/
+build/
+*.egg-info/
+__pycache__/
+*.pyc
+tools/pypi_flood.py
+
+.pytest_cache/
+.venv/
+venv/
+.DS_Store

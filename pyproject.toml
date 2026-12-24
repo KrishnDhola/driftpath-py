@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "driftpath"
+version = "1.0.0"
+description = "Human-like pointer paths. Zero-dependency generator for natural cursor movement between two points: smooth easing, gentle drift, micro tremor and optional overshoot."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Krishn Dhola", email = "mythicalmonsters45@gmail.com" }]
+requires-python = ">=3.8"
+keywords = [
+    "cursor", "pointer", "mouse", "movement", "bezier", "animation",
+    "easing", "human-like", "ui", "automation", "zero-dependency",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Multimedia :: Graphics",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/KrishnDhola/driftpath-py"
+Repository = "https://github.com/KrishnDhola/driftpath-py.git"
+Source = "https://github.com/KrishnDhola/driftpath-py"
+Issues = "https://github.com/KrishnDhola/driftpath-py/issues"
+PyPI = "https://pypi.org/project/driftpath/"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+driftpath = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
